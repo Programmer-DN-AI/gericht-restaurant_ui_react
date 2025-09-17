@@ -1,5 +1,5 @@
 <div align="center">
-    <a href="https://gericht-restaurant-fv.netlify.app" target="_blank">
+    <a href="https://gericht-restaurant-ui-react.vercel.app" target="_blank">
       <img src="public/design/preview.png" alt="Project Banner">
     </a>
   <h3 align="center">Gericht Restaurant</h3>
